@@ -10,4 +10,6 @@ Graham won a national [Digital Hero Award](http://digitalheroes.talktalk.co.uk/2
 
 Graham is more than happy to repeat these talks, upon request, to interested groups e.g. Church groups, old folks clubs, lunch clubs and the like.
 
+***
+
 Please visit our website for more details of our [Monthly Information Talks](http://silvercitysurfers.co.uk/information-sessions/) and future talks.
