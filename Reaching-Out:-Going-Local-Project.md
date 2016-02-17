@@ -13,5 +13,5 @@ Going Local is working with and setting up local groups within four areas of the
 
   **Sheddocksley**    ------     **Seaton**   ------  **Aberdeen Health Village**   ------     **Mastrick**
 
-Please visit our website for more details of this **[Going Local Project](http://silvercitysurfers.co.uk/projects/reaching-going-local-project/)**.
 ***
+Please visit our website for more details of this **[Going Local Project](http://silvercitysurfers.co.uk/projects/reaching-going-local-project/)**.
